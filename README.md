@@ -56,7 +56,7 @@ The odds API needs a key from a paid plan. Pick a plan at [**odds-api.io/pricing
 | Esports | CS2, League of Legends, Dota 2 |
 | ...and 30 more | 37 sports in total |
 
-Odds come from **500+ bookmakers**, including Bet365, DraftKings, FanDuel, Betfair, Unibet and SingBet. See the [full coverage list](https://odds-api.io/sportsbooks#coverage).
+Odds come from **500+ bookmakers**, including Bet365, FanDuel, BetMGM, Betfair, Unibet and SingBet. See the [full coverage list](https://odds-api.io/sportsbooks#coverage).
 
 ## Documentation
 
@@ -199,7 +199,7 @@ use OddsApiIo\Exception\ForbiddenException;
 
 try {
     $tournaments = $client->getOutrights(sport: 'golf', league: 'pga-tour');
-    $odds = $client->getOutrightOdds($tournaments[0]['id'], ['DraftKings', 'Betfair Exchange']);
+    $odds = $client->getOutrightOdds($tournaments[0]['id'], ['FanDuel', 'Betfair Exchange']);
     $results = $client->getOutrightResults($tournaments[0]['id']);
 } catch (ForbiddenException $e) {
     if ($e->isAddOnRequired()) {

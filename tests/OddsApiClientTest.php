@@ -180,7 +180,7 @@ final class OddsApiClientTest extends TestCase
         yield 'closing lines' => [fn (OddsApiClient $c) => $c->getClosingLines('football', ['a', 'b'], '2026-01-01T00:00:00Z', '2026-03-01T00:00:00Z', 'ML', 'Bet365', 100, 200), 'GET', '/v3/historical/closing-lines', ['sport' => 'football', 'leagues' => 'a,b', 'from' => '2026-01-01T00:00:00Z', 'to' => '2026-03-01T00:00:00Z', 'markets' => 'ML', 'bookmakers' => 'Bet365', 'limit' => '100', 'skip' => '200']];
         yield 'settlements' => [fn (OddsApiClient $c) => $c->getSettlements([1, 2, 3]), 'GET', '/v3/settlements', ['eventIds' => '1,2,3']];
         yield 'outrights' => [fn (OddsApiClient $c) => $c->getOutrights(league: 'majors'), 'GET', '/v3/outrights', ['sport' => 'golf', 'league' => 'majors']];
-        yield 'outright odds' => [fn (OddsApiClient $c) => $c->getOutrightOdds(1001, ['DraftKings']), 'GET', '/v3/outrights/odds', ['id' => '1001', 'bookmakers' => 'DraftKings']];
+        yield 'outright odds' => [fn (OddsApiClient $c) => $c->getOutrightOdds(1001, ['FanDuel']), 'GET', '/v3/outrights/odds', ['id' => '1001', 'bookmakers' => 'FanDuel']];
         yield 'outright results' => [fn (OddsApiClient $c) => $c->getOutrightResults(1001), 'GET', '/v3/outrights/results', ['id' => '1001']];
         yield 'participants' => [fn (OddsApiClient $c) => $c->getParticipants('football', 'Chelsea'), 'GET', '/v3/participants', ['sport' => 'football', 'search' => 'Chelsea']];
         yield 'participant' => [fn (OddsApiClient $c) => $c->getParticipantById(45), 'GET', '/v3/participants/45', []];
