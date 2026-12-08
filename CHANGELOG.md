@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 (2026-12-08)
+
+- Docs: updated the bookmaker names used in the README examples. Coverage is now 37 sports.
+
 ## 0.1.2 (2026-11-20)
 
 - Docs: coverage is now 500+ bookmakers in the package description and README.
