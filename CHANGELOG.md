@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 (2026-12-11)
+
+- Docs: bookmaker trademark notice.
+
 ## 0.1.3 (2026-12-08)
 
 - Docs: updated the bookmaker names used in the README examples. Coverage is now 37 sports.
